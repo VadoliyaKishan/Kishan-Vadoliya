@@ -130,10 +130,12 @@ Have a mobile application idea or software project? Feel free to connect and dis
 
 <img src="https://raw.githubusercontent.com/VadoliyaKishan/Kishan-Vadoliya/refs/heads/main/mobile_app_developer.webp" alt="VadoliyaKishan" width="100%" />
 
+**Thank you for visiting my profile!** ⭐
+
 <h3 align="left">Support:</h3>
 <p><a href="https://www.buymeacoffee.com/Kishan Vadoliya"> <img align="left" src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" height="50" width="210" alt="VadoliyaKishan" /></a></p>
 
 
 <p><img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=VadoliyaKishan&show_icons=true&locale=en" alt="VadoliyaKishan" /></p>
 
-**Thank you for visiting my profile!** ⭐
+
